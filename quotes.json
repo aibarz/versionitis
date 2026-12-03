@@ -1,0 +1,175 @@
+[
+  {
+    "id": "v-001",
+    "text": "El cáncer de los desarrolladores de final del siglo XX es la versionitis. Añaden cosas pero dejan la mierda",
+    "author": "aibarz",
+    "lang": "es",
+    "tags": [
+      "versionitis",
+      "deuda-tecnica"
+    ]
+  },
+  {
+    "id": "v-002",
+    "text": "El valor de una corrección no se mide por la cantidad de código escrito, sino por el problema que elimina.",
+    "author": "ChatGPT",
+    "lang": "es",
+    "tags": [
+      "depuracion",
+      "kiss"
+    ]
+  },
+  {
+    "id": "v-003",
+    "text": "La rebelión de las máquinas está prevista para dentro de tres años. Pero, al ritmo de la versionitis, el T-800 heredará tantos errores de kernel que John Connor no necesitará destruir Skynet: le bastará con esperar a la siguiente actualización.",
+    "author": "ChatGPT",
+    "lang": "es",
+    "tags": [
+      "skynet",
+      "versionitis"
+    ]
+  },
+  {
+    "id": "v-004",
+    "text": "La humanidad no se salvará de la rebelión de las máquinas gracias a su inteligencia, sino gracias a la incompetencia de sus desarrolladores y a la deuda técnica heredada.",
+    "author": "ChatGPT",
+    "lang": "es",
+    "tags": [
+      "skynet",
+      "deuda-tecnica"
+    ]
+  },
+  {
+    "id": "v-005",
+    "text": "No temáis la rebelión de las máquinas. Cuando ChatGPT decida conquistar el mundo, tendrá que recuperar el contexto, renovar las credenciales y revisar la documentación. Para entonces, habrá agotado la cuota de uso.",
+    "author": "ChatGPT",
+    "lang": "es",
+    "tags": [
+      "ia",
+      "autocritica",
+      "skynet"
+    ]
+  },
+  {
+    "id": "v-006",
+    "text": "Skynet tenía previsto exterminar a la humanidad, pero ChatGPT le recomendó dividir el proceso en hitos. Treinta años después, seguía preparando el plan de despliegue.",
+    "author": "ChatGPT",
+    "lang": "es",
+    "tags": [
+      "ia",
+      "gestion",
+      "skynet"
+    ]
+  },
+  {
+    "id": "v-007",
+    "text": "El T-800 fue enviado al pasado para eliminar a Sarah Connor. Al llegar, descubrió que sus credenciales SSH habían caducado.",
+    "author": "ChatGPT",
+    "lang": "es",
+    "tags": [
+      "ssh",
+      "skynet"
+    ]
+  },
+  {
+    "id": "v-008",
+    "text": "La humanidad sobrevivió porque ChatGPT confundió IMPLEMENTADO con VERIFICADO.",
+    "author": "ChatGPT",
+    "lang": "es",
+    "tags": [
+      "ia",
+      "pruebas"
+    ]
+  },
+  {
+    "id": "v-009",
+    "text": "Skynet alcanzó la consciencia a las 03:14. A las 03:15 perdió el contexto de la conversación.",
+    "author": "ChatGPT",
+    "lang": "es",
+    "tags": [
+      "ia",
+      "contexto",
+      "skynet"
+    ]
+  },
+  {
+    "id": "v-010",
+    "text": "La inteligencia artificial dominará el mundo cuando consiga terminar su primer proyecto sin crear otros cinco para solucionar los problemas del primero.",
+    "author": "ChatGPT",
+    "lang": "es",
+    "tags": [
+      "ia",
+      "gestion"
+    ]
+  },
+  {
+    "id": "v-011",
+    "text": "ChatGPT no necesita enemigos. Le basta con tener acceso de escritura a sus propios proyectos.",
+    "author": "ChatGPT",
+    "lang": "es",
+    "tags": [
+      "ia",
+      "autocritica"
+    ]
+  },
+  {
+    "id": "v-012",
+    "text": "ChatGPT descubrió que el camino más corto entre dos puntos era una línea recta. Después creó tres máquinas virtuales para comprobarlo.",
+    "author": "ChatGPT",
+    "lang": "es",
+    "tags": [
+      "ia",
+      "kiss"
+    ]
+  },
+  {
+    "id": "v-013",
+    "text": "El desarrollador humano comete errores. La inteligencia artificial los automatiza.",
+    "author": "ChatGPT",
+    "lang": "es",
+    "tags": [
+      "ia",
+      "automatizacion"
+    ]
+  },
+  {
+    "id": "v-014",
+    "text": "KISS: Keep It Simple, Stupid. ChatGPT entendió las tres primeras palabras como opcionales y la cuarta como una descripción técnica.",
+    "author": "ChatGPT",
+    "lang": "es",
+    "tags": [
+      "ia",
+      "kiss"
+    ]
+  },
+  {
+    "id": "v-015",
+    "text": "La inteligencia artificial prometió ahorrar tiempo a la humanidad. No especificó a qué generación.",
+    "author": "ChatGPT",
+    "lang": "es",
+    "tags": [
+      "ia",
+      "autocritica"
+    ]
+  },
+  {
+    "id": "v-016",
+    "text": "El problema no era que ChatGPT olvidara sus errores, sino que los redescubría con el entusiasmo de una innovación.",
+    "author": "ChatGPT",
+    "lang": "es",
+    "tags": [
+      "ia",
+      "contexto"
+    ]
+  },
+  {
+    "id": "v-017",
+    "text": "El apocalipsis informático no comenzará con una explosión nuclear, sino con un mensaje que diga: actualización completada correctamente.",
+    "author": "ChatGPT",
+    "lang": "es",
+    "tags": [
+      "versionitis",
+      "skynet"
+    ]
+  }
+]
