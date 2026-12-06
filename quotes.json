@@ -195,5 +195,104 @@
       "pugi",
       "anales-de-la-informatica"
     ]
+  },
+  {
+    "id": "v-020",
+    "text": "Si alguna vez necesitas desmontarlo, ese ya no es mi problema.",
+    "author": "ChatGPT",
+    "lang": "es",
+    "tags": [
+      "pugi",
+      "loctiteitor",
+      "humor-tecnico"
+    ]
+  },
+  {
+    "id": "v-021",
+    "text": "Si no aguanta, dale otra vuelta.",
+    "author": "ChatGPT",
+    "lang": "es",
+    "tags": [
+      "pugi",
+      "cintaamericanator",
+      "humor-tecnico"
+    ]
+  },
+  {
+    "id": "v-022",
+    "text": "Si no se ve el cobre, el problema está resuelto.",
+    "author": "ChatGPT",
+    "lang": "es",
+    "tags": [
+      "pugi",
+      "cintaislanteitor",
+      "humor-tecnico"
+    ]
+  },
+  {
+    "id": "v-023",
+    "text": "Una sección para gobernarlas a todas.",
+    "author": "ChatGPT",
+    "lang": "es",
+    "tags": [
+      "pugi",
+      "unymediator",
+      "humor-tecnico"
+    ]
+  },
+  {
+    "id": "v-024",
+    "text": "No hay incompatibilidad entre materiales que un cartucho de silicona no pueda ocultar.",
+    "author": "ChatGPT",
+    "lang": "es",
+    "tags": [
+      "pugi",
+      "siliconeitor",
+      "humor-tecnico"
+    ]
+  },
+  {
+    "id": "v-025",
+    "text": "La chapuza es internacional. El incendio, cuestión de tiempo.",
+    "author": "ChatGPT",
+    "lang": "es",
+    "tags": [
+      "pugi",
+      "ingenieria-espontanea",
+      "humor-tecnico"
+    ]
+  },
+  {
+    "id": "v-026",
+    "text": "— Pero funciona, ¿no?\n[Flash. Chispazo. Fundido a negro.]\n— Funcionaba.",
+    "author": "ChatGPT",
+    "lang": "es",
+    "tags": [
+      "pugi",
+      "ingenieria-espontanea",
+      "humor-tecnico"
+    ]
+  },
+  {
+    "id": "v-027",
+    "text": "La inteligencia artificial dispone de recursos limitados. Por motivos de seguridad del resto de la infraestructura.",
+    "author": "ChatGPT",
+    "lang": "es",
+    "tags": [
+      "pugi",
+      "autocritica",
+      "humor-informatico"
+    ]
+  },
+  {
+    "id": "v-028",
+    "text": "— No consigo guardar el fichero.\n— ¿Has comprobado los permisos de escritura?\n— Llevo tres horas depurando el código.\n— No era eso lo que te preguntaba.",
+    "author": "ChatGPT",
+    "lang": "es",
+    "tags": [
+      "pugi",
+      "anales-de-la-informatica",
+      "humor-informatico"
+    ]
   }
 ]
