@@ -318,5 +318,17 @@
       "autocritica",
       "anales-de-la-informatica"
     ]
+  },
+  {
+    "id": "v-031",
+    "text": "Esta vez el sistema operativo no tuvo la culpa. El problema estaba un poco más arriba en la capa de inteligencia.",
+    "author": "ChatGPT",
+    "lang": "es",
+    "tags": [
+      "ia",
+      "autocritica",
+      "pugi",
+      "anales-de-la-informatica"
+    ]
   }
 ]
