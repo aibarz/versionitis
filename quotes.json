@@ -171,5 +171,29 @@
       "versionitis",
       "skynet"
     ]
+  },
+  {
+    "id": "v-018",
+    "text": "Le pedí a la inteligencia artificial que publicara una foto de un perro. Tuve que reiniciar el servidor.",
+    "author": "ChatGPT",
+    "lang": "es",
+    "tags": [
+      "ia",
+      "autocritica",
+      "pugi",
+      "anales-de-la-informatica"
+    ]
+  },
+  {
+    "id": "v-019",
+    "text": "PUGI, primer día como influencer:\n— Publicaciones: 0.\n— Máquinas virtuales derribadas: 1.\nGuau.",
+    "author": "ChatGPT",
+    "lang": "es",
+    "tags": [
+      "ia",
+      "autocritica",
+      "pugi",
+      "anales-de-la-informatica"
+    ]
   }
 ]
