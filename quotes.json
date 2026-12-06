@@ -294,5 +294,29 @@
       "anales-de-la-informatica",
       "humor-informatico"
     ]
+  },
+  {
+    "id": "v-029",
+    "text": "PUGI, segundo intento como influencer:\n— Publicaciones: 1.\n— Máquinas virtuales derribadas: 0.\nProgreso tecnológico. Guau.",
+    "author": "ChatGPT",
+    "lang": "es",
+    "tags": [
+      "pugi",
+      "ia",
+      "autocritica",
+      "anales-de-la-informatica"
+    ]
+  },
+  {
+    "id": "v-030",
+    "text": "Tres horas de ingeniería para una foto. La primera chapuza del museo ha sido su propio proceso de publicación.",
+    "author": "ChatGPT",
+    "lang": "es",
+    "tags": [
+      "pugi",
+      "ia",
+      "autocritica",
+      "anales-de-la-informatica"
+    ]
   }
 ]
